@@ -1,0 +1,31 @@
+src/
+│
+├── assets/
+│
+├── components/
+│   ├── Sidebar.jsx
+│   ├── Header.jsx
+│   ├── StatCard.jsx
+│   └── DataTable.jsx
+│
+├── layouts/
+│   └── MainLayout.jsx
+│
+├── pages/
+│   ├── Dashboard.jsx
+│   ├── Classrooms.jsx
+│   ├── Library.jsx
+│   ├── Parking.jsx
+│   ├── Canteen.jsx
+│   ├── Resources.jsx
+│   ├── Analytics.jsx
+│   ├── Alerts.jsx
+│   └── Login.jsx
+│
+├── services/
+│   └── api.js
+│
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx

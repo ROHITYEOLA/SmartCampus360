@@ -1,0 +1,104 @@
+{
+  "classrooms": [
+    {
+      "name": "Room 301",
+      "building": "Block A",
+      "capacity": 200,
+      "occupied": 100,
+      "status": "available",
+      "id": "37d35ea8-20e9-45a1-9afd-77556fceede3"
+    },
+    {
+      "id": "room-204",
+      "name": "Room 204",
+      "building": "Block A",
+      "capacity": 60,
+      "occupied": 52,
+      "status": "available"
+    },
+    {
+      "id": "room-105",
+      "name": "Room 105",
+      "building": "Block B",
+      "capacity": 40,
+      "occupied": 24,
+      "status": "available"
+    }
+  ],
+  "library": [
+    {
+      "title": "DevOps",
+      "author": "max",
+      "copies": 15,
+      "available": 3,
+      "id": "9dc3c661-6b9f-46d2-8e96-277bbc30b59a"
+    },
+    {
+      "id": "lib-001",
+      "title": "Introduction to Computer Science",
+      "author": "A. Sharma",
+      "copies": 12,
+      "available": 8
+    }
+  ],
+  "parking": [
+    {
+      "id": "park-main",
+      "name": "Main campus parking",
+      "capacity": 300,
+      "occupied": 204,
+      "status": "open"
+    }
+  ],
+  "canteen": [
+    {
+      "id": "food-001",
+      "name": "Vegetable rice bowl",
+      "category": "Meals",
+      "price": 75,
+      "available": true
+    }
+  ],
+  "resources": [
+    {
+      "id": "resource-001",
+      "name": "Electricity",
+      "category": "Energy",
+      "usage": 76,
+      "unit": "%"
+    },
+    {
+      "id": "resource-002",
+      "name": "Water",
+      "category": "Utilities",
+      "usage": 62,
+      "unit": "%"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-001",
+      "title": "Classroom occupancy is high",
+      "description": "Block A - Room 204",
+      "type": "warning",
+      "createdAt": "2026-12-09T08:00:00.000Z",
+      "read": false
+    },
+    {
+      "id": "alert-002",
+      "title": "Parking capacity almost full",
+      "description": "Main campus parking",
+      "type": "danger",
+      "createdAt": "2026-12-09T07:45:00.000Z",
+      "read": true
+    },
+    {
+      "id": "alert-003",
+      "title": "Library resources updated",
+      "description": "New books added",
+      "type": "success",
+      "createdAt": "2026-12-09T07:00:00.000Z",
+      "read": true
+    }
+  ]
+}
